@@ -58,7 +58,9 @@ export type CommonInitEmitter = () => Emitter;
 
 // lib/common/init/log.js
 
-export type Log = <T>(o: T) => void;
+export type LogLevel = 'debug' | 'info' | 'warn' | 'error';
+
+export type Log = (<T>(o: T) => void) & Record<LogLevel, <T>(o: T) => void>;
 export type CommonInitLog = <T>(label: T, indent?: boolean, out?: 'log' | 'error') => Log;
 
 // lib/common/init/index.js

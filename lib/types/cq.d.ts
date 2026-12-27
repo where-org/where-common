@@ -14,7 +14,7 @@ export type ConditionQuery = ConditionObject | ConditionString;
 export type CqParse = (string: ConditionString, ignore?: string) => ConditionObject;
 export type CqString = (object: ConditionObject) => ConditionString;
 
-export type CqOperators = ('=' | '!' | '<' | '>' | '<=' | '>=' | | '-' | '*'| '!*')[];
+export type CqOperators = ('=' | '!' | '<' | '>' | '<=' | '>=' | '-' | '*'| '!*')[];
 
 // deprecated
 //type WolL = 'select' | 'where' | 'order' | 'limit';
