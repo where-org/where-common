@@ -64,6 +64,30 @@ defs:
 
 
 scope:
+- name: '@me'
+  method: [GET]
+  schema:
+    title: '@me'
+    description: me.
+    type: array
+    items:
+      type: object
+      required: [description, scope]
+      additionalProperties: false
+      properties:
+        sub:
+          description: subject
+          type: string
+          readOnly: true
+        scp:
+          description: subject
+          type: string
+          readOnly: true
+        grantedScopes:
+          description: grantedScopes
+          type: object
+          readOnly: true
+
 - name: '@spec'
   method: [GET]
   schema:
@@ -75,7 +99,6 @@ scope:
       required: [description, scope]
       additionalProperties: false
       properties:
-
         description:
           description: App description
           type: string
