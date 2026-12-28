@@ -24,6 +24,9 @@
     "./lib/common/index.js": "./lib/common/index-browser.js",
     "./lib/common/init/index.js": "./lib/common/init/index-browser.js"
   },
+  "engines": {
+    "node": ">=22"
+  },
   "dependencies": {
     "argon2": "^0.44.0",
     "bcrypt": "^6.0.0",

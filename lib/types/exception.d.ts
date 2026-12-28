@@ -1,19 +1,32 @@
-// ConnectionExcption
+import type { StatusCode, StatusNumber } from './define.js';
+
+// ConfigurationException
+export declare class ConfigurationException extends Error {
+  constructor(message?: string, options?: ErrorOptions);
+}
+
+// ConnectionException
 export declare class ConnectionException extends Error {
-  constructor(message: string);
+  constructor(message?: string, options?: ErrorOptions);
 }
 
 // UrlException
 export declare class UrlException extends Error {
-  constructor(message: string);
+  constructor(message?: string, options?: ErrorOptions);
 }
 
 // ServerException
 export declare class ServerException extends Error {
-  static header: string; g
-  status: any; // henko yotei
-  debug?: string;
-  constructor(message: number, debug?: string);
+  static header: string;
+  status: { code: StatusCode };
+  debug: string | null;
+  constructor(number: StatusNumber, debug?: string | null, options?: ErrorOptions & { [key: string]: any });
 }
 
 // ServerError
+export declare class ServerError extends Error {
+  static header: string;
+  status: { code: StatusCode };
+  debug: string | null;
+  constructor(number: StatusNumber, debug?: string | null, options?: ErrorOptions & { [key: string]: any });
+}
