@@ -28,7 +28,7 @@ export type CqOperators = ('=' | '!' | '<' | '>' | '<=' | '>=' | '-' | '*'| '!*'
 //};
 
 export type Cq = {
-  operators: CqOperators, key: CqKey, r: CqR, parse: CqParse, string: CqString, 
+  parse: CqParse, string: CqString,
 };
 
 // const

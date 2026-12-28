@@ -1,4 +1,4 @@
-import type { ConditionObject, CqOperator } from './cq.js';
+import type { ConditionObject, CqOperators } from './cq.js';
 
 // where data array
 type Data = string | number | boolean | Date | null | undefined;
@@ -12,7 +12,7 @@ export type DataArray<T = DataObject> = DataArrayBase<T>;
 
 // Da
 export type DaSplit = (key: string) => [string, string];
-export type DaSplitInit = (operator: CqOperator) => DaSplit;
+export type DaSplitInit = (operators: CqOperators) => DaSplit;
 
 export type DaParse = <T = DataObject>
   (object: any, contentType?: string) => DataArray<T>;
