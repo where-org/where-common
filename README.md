@@ -1,3 +1,7 @@
+<p align="right">
+  EN | <a href="https://github.com/where-org/where-common/blob/main/README.ja.md">JA</a>
+</p>
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/where-org/where-common/main/.github/assets/where-common-logo.svg" alt="where-common" width="640">
 </p>
@@ -10,11 +14,7 @@
 </p>
 
 <p align="center">
-  EN | <a href="https://github.com/where-org/where-common/blob/main/README.ja.md">JA</a>
+  <i>Provides common functionality and utility commands for where-modules</i>
 </p>
 
 <hr>
-
-<p align="center">
-  <b>where-common</b> <i>Provides common functionality and utility commands for where-modules</i>
-</p>
