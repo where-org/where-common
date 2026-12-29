@@ -13,6 +13,7 @@ export type ConditionQuery = ConditionObject | ConditionString;
 // Cq
 export type CqParse = (string: ConditionString, ignore?: string) => ConditionObject;
 export type CqString = (object: ConditionObject) => ConditionString;
+export type CqBranch = (where: Condition) => Condition[];
 
 export type CqOperators = ('=' | '!' | '<' | '>' | '<=' | '>=' | '-' | '*'| '!*')[];
 
@@ -28,7 +29,7 @@ export type CqOperators = ('=' | '!' | '<' | '>' | '<=' | '>=' | '-' | '*'| '!*'
 //};
 
 export type Cq = {
-  parse: CqParse, string: CqString,
+  parse: CqParse, string: CqString, branch: CqBranch,
 };
 
 // const
