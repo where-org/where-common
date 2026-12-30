@@ -66,7 +66,10 @@ export type LogLabel = string | {
   module: string, level?: LogLevel, [key: string]: any,
 };
 
-export type Log = (<T>(o: T) => void) & Record<LogLevel, <T>(o: T) => void>;
+export type Log = (<T>(o: T) => void) & Record<LogLevel | 'always', <T>(o: T) => void> & {
+  setLevel: (level: LogLevel) => void,
+};
+
 export type CommonInitLog = (label: LogLabel, indent?: boolean, out?: 'log' | 'error') => Log;
 
 // lib/common/init/index.js

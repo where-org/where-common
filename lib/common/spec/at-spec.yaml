@@ -68,23 +68,22 @@ scope:
   method: [GET]
   schema:
     title: '@me'
-    description: me.
+    description: Claims and granted scopes of the authenticated user
     type: array
     items:
       type: object
-      required: [description, scope]
-      additionalProperties: false
+      required: [grantedScopes]
       properties:
         sub:
-          description: subject
+          description: Subject (user identifier)
           type: string
           readOnly: true
         scp:
-          description: subject
+          description: Space-separated list of scopes in {scope}:{action} format
           type: string
           readOnly: true
         grantedScopes:
-          description: grantedScopes
+          description: Granted action (read or write) for each scope name
           type: object
           readOnly: true
 
