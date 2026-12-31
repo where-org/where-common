@@ -1,4 +1,4 @@
-import type { StatusCode, StatusNumber } from './define.js';
+import type { StatusNumber } from './define.js';
 
 // ConfigurationException
 export declare class ConfigurationException extends Error {
@@ -15,10 +15,15 @@ export declare class UrlException extends Error {
   constructor(message?: string, options?: ErrorOptions);
 }
 
+// ClientException
+export declare class ClientException extends Error {
+  constructor(message?: string, options?: ErrorOptions);
+}
+
 // ServerException
 export declare class ServerException extends Error {
   static header: string;
-  status: { code: StatusCode };
+  status: { code: { number: number, message: string } };
   debug: string | null;
   constructor(number: StatusNumber, debug?: string | null, options?: ErrorOptions & { [key: string]: any });
 }
@@ -26,7 +31,7 @@ export declare class ServerException extends Error {
 // ServerError
 export declare class ServerError extends Error {
   static header: string;
-  status: { code: StatusCode };
+  status: { code: { number: number, message: string } };
   debug: string | null;
   constructor(number: StatusNumber, debug?: string | null, options?: ErrorOptions & { [key: string]: any });
 }
